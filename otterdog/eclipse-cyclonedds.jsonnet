@@ -103,6 +103,15 @@ orgs.newOrg('iot.cyclonedds', 'eclipse-cyclonedds') {
         default_workflow_permissions: "write",
       },
     },
+    orgs.newRepo('cyclonedds-router') {
+      allow_merge_commit: true,
+      allow_update_branch: false,
+      default_branch: "master",
+      delete_branch_on_merge: false,
+      description: "DDS router for Eclipse Cyclone DDS",
+      private_vulnerability_reporting_enabled: true,
+      web_commit_signoff_required: false,
+    },
     orgs.newRepo('cyclonedds-rust') {
       allow_merge_commit: true,
       allow_update_branch: false,
